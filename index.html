@@ -1,0 +1,52 @@
+<!--Start Date: Sept 16th, 2025-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <title>Pomodoro Timer</title>
+</head>
+<body>
+    <audio src="/assets/sounds/breakOverSound.mp3" id="breakOverSound" preload="auto"></audio>
+    <audio src="/assets/sounds/workOverSound.mp3" id="workOverSound" preload="auto"></audio>
+    <div class="wrapper">
+        <div class="setTimerPage">
+            <header>
+                <h1>Focus Session</h1>
+            </header>
+            <div class="userSettings">
+                <label for="workTime">Work Time(In Mins): </label><br>
+                <input type="number" id="workTime" value="25">
+                <br><br>
+                <label for="shortBreakTime">Short Break Time(In Mins): </label><br>
+                <input type="number" id="shortBreakTime" value="5">
+                <br><br>
+                <label for="longBreakTime">Long Break Time(In Mins): </label><br>
+                <input type="number" id="longBreakTime" value="15">
+            </div>
+            <div class="setTimerBtnBox">
+                <button id="setTimerBtn">Set Timer</button>
+            </div>
+        </div>
+        <div class="pomodoroPage">
+            <div class="header">
+                <button id="exitBtn">exit</button>
+                <h1>Stay Focused</h1>
+            </div>
+            <div class="timerBox">
+                <p id="timer"></p>
+                <p id="sessionStatus">WORK</p>
+            </div>
+            <div class="timerSettingsBtnBox">
+                <button id="resetBtn">Reset</button>
+                <button id="startPausePlayBtn">Start</button>
+            </div>
+        </div>
+        <!--Ding sound notifications-->
+        <!--Preload is an optimization hint for browser. preload-none: this causes the sound to only load when called in js. preload-auto: allows it load even b4 it is called in js. setting to auto prevents delay when it is called-->
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
